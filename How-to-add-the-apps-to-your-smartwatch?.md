@@ -1,6 +1,6 @@
 **In this tutorial it is supposed that Android Studio and its drivers are correctly installed in the computer. Also that the USB Debugging Mode is Enabled in the smartwatch.**
 
-* Download the zip from: https://github.com/enriquecoronadozu/smartwatches_apps and unzip the files. 
+* Download the zip from: https://github.com/EmaroLab/wearami_smartwatch and unzip the files. 
 * Open Android Studio.
 * In the "Welcome to Android Studio" windows select "Open existing Android Studio project".
 * Search the folder that was unzipped in step 1
